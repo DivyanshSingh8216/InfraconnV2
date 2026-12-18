@@ -26,7 +26,7 @@ Technology choices will be confirmed during implementation based on repository c
 
 ## Development
 
-The application scaffold will be added in the next implementation step. Never commit credentials or production secrets. Use environment variables for local and deployed configuration.
+The initial customer-facing homepage lives in `frontend/`. See its README for local setup. Never commit credentials or production secrets. Use environment variables for local and deployed configuration.
 
 ## Documentation
 

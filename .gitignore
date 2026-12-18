@@ -1,0 +1,21 @@
+# Dependencies and build outputs
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# TypeScript and tooling caches
+*.tsbuildinfo
+.eslintcache
+
+# Editor / operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
