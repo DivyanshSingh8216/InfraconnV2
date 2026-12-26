@@ -1,0 +1,3 @@
+import Link from "next/link";
+import PreviewShell from "../components/preview-shell";
+export default function SignUpPage() { return <PreviewShell eyebrow="ACCOUNT / CREATE ACCOUNT" title="Start with the place you have."><form className="preview-form"><label>Your name<input placeholder="Name" disabled /></label><label>Email<input type="email" placeholder="you@example.com" disabled /></label><label>I am here as<select disabled><option>Homeowner</option><option>Architect or studio</option></select></label><button type="button" disabled>Account creation opens soon</button><small>Authentication is not connected in this preview.</small></form><p className="form-foot">Already have an account? <Link href="/sign-in">Sign in ↗</Link></p></PreviewShell>; }

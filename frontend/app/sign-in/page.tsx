@@ -1,0 +1,3 @@
+import Link from "next/link";
+import PreviewShell from "../components/preview-shell";
+export default function SignInPage() { return <PreviewShell eyebrow="ACCOUNT / SIGN IN" title="Welcome back to your plans."><form className="preview-form"><label>Email<input type="email" placeholder="you@example.com" disabled /></label><label>Password<input type="password" placeholder="Your password" disabled /></label><button type="button" disabled>Sign-in opens with account services</button><small>Authentication is not connected in this preview.</small></form><p className="form-foot">New to Infraconn? <Link href="/sign-up">Create an account ↗</Link></p></PreviewShell>; }

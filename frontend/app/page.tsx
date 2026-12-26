@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Suspense } from "react";
 import DesignFinder from "./components/design-finder";
 
 function Brand() {
@@ -28,11 +29,11 @@ export default function Home() {
       <header className="site-header">
         <Brand />
         <nav className="main-nav" aria-label="Main navigation">
-          <a href="#designs">Find a design</a>
+          <a href="/designs">Find a design</a>
           <a href="#approach">Our approach</a>
-          <a href="#architects">For architects</a>
+          <a href="/architect">For architects</a>
         </nav>
-        <a className="header-cta" href="#architects">List your design <span aria-hidden="true">↗</span></a>
+        <a className="header-cta" href="/sign-in">Sign in <span aria-hidden="true">↗</span></a>
       </header>
 
       <section className="hero">
@@ -62,7 +63,7 @@ export default function Home() {
         <div className="hero-edge-note">SPACE · SHADE · SENSE OF HOME</div>
       </section>
 
-      <DesignFinder />
+      <Suspense fallback={<div className="catalog-loading">Loading the design library…</div>}><DesignFinder /></Suspense>
 
       <section className="place-section" id="approach">
         <div className="place-image-wrap"><Image src="/images/monsoon-kochi.webp" alt="A Kerala home designed for shade and monsoon rain" fill sizes="(max-width: 760px) 100vw, 48vw" /><span className="image-note">01 · RAIN-READY LIVING</span></div>
