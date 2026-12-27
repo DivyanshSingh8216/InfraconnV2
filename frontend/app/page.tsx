@@ -13,8 +13,9 @@ function Brand() {
 }
 
 export const metadata = {
-  title: "Infraconn — Indian home designs, made for your plot",
-  description: "Explore architect-designed home plans shaped for Indian plots, climates, and the way families live.",
+  title: "Indian House Plans & Home Designs for Your Plot",
+  description: "Explore Indian house plans and home designs by plot size, bedrooms, kitchen style, bathrooms, and floors. Discover thoughtful sample plans from independent architects.",
+  keywords: ["Indian house plans", "home designs India", "house plans by plot size", "3 bedroom house plan", "Indian home design"],
 };
 
 export default function Home() {

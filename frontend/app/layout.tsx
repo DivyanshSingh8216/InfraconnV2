@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
+import FloatingTools from "./components/floating-tools";
 
 export const metadata: Metadata = {
-  title: "Infraconn — Find a design that feels like yours",
-  description:
-    "Discover thoughtful architectural designs from independent architects. Find a home that fits your site, budget, and way of living.",
+  metadataBase: new URL("https://infraconnv2.vercel.app"),
+  title: { default: "Indian House Plans & Home Designs | Infraconn", template: "%s | Infraconn" },
+  description: "Browse Indian home designs and house plans by plot size, bedrooms, kitchen style, bathrooms, and floors. Explore sample plans from independent architects.",
+  keywords: ["Indian house plans", "home designs India", "house floor plans", "3 BHK house plan", "plot size house plan", "Indian home design", "open kitchen house design", "architectural house plans"],
+  openGraph: { type: "website", siteName: "Infraconn", title: "Indian House Plans & Home Designs", description: "Find a home plan that fits your plot and the way your family lives." },
 };
 
 export default function RootLayout({
@@ -15,7 +18,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>{children}<FloatingTools /></body>
     </html>
   );
 }
