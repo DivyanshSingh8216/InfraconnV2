@@ -23,6 +23,7 @@ InfraconnV2 helps customers find architectural designs that fit their needs and 
 
 ### Later priorities
 
+- Conversational design assistant that turns home requirements into public catalogue filters and explains verified listing information (P1).
 - AI assisted recommendations based on structured customer requirements (P1).
 - Wishlist (P1).
 - Separately paid customization requests to the architect (P1).
@@ -56,7 +57,17 @@ Before purchase, customers can see watermarked preview images and basic project 
 
 ## AI scope
 
-For the MVP, recommendation logic should start with structured filtering and matching. An AI service may translate natural language requirements into structured filters and explain matches. Do not train a custom model for the initial release. Future generated concepts must be reviewed by a qualified professional before construction use.
+The on-site design assistant should make browsing feel conversational. It can ask about plot dimensions, bedrooms, kitchen layout, bathrooms, floors, budget, and style, then search the public catalogue and link to matching designs. It can explain the platform’s approach using approved product information and offer a human contact handoff.
+
+The first virtual agent should use allowlisted server tools over structured catalogue data. Keep model credentials on the server. The agent must not reveal purchased files, invent listing details or package terms, or give construction-suitability guarantees. When catalogue facts are missing, it should say so and offer the contact page. Do not train a custom model for the initial release. Future generated concepts must be reviewed by a qualified professional before construction use.
+
+### Conversational assistant acceptance criteria
+
+- The visitor can start without creating an account.
+- The assistant can turn plain-language home requirements into the current browse filters and show relevant public design cards.
+- Every claimed specification or price comes from an approved public listing record.
+- The visitor can continue browsing, open a listing, or contact the team from the conversation.
+- The interface clearly handles unavailable information and service errors without fabricating an answer.
 
 ## Non-functional requirements
 
