@@ -23,7 +23,7 @@ export default function Home() {
     <main id="top">
       <div className="top-note">
         <span className="top-note-mark" aria-hidden="true">✳</span>
-        <span>Thoughtful homes start with the place you have.</span>
+        <span>Indian home plans, shaped around the way you live.</span>
         <a href="#designs">Explore the design library <span aria-hidden="true">↗</span></a>
       </div>
 
@@ -40,11 +40,11 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-square" /> DESIGN THAT STARTS WITH YOUR SITE</div>
-          <h1>A home plan<br />that feels <em>like yours.</em></h1>
-          <p className="hero-lede">Architect-designed homes for the plot you already own — shaped around Indian light, weather, budgets, and everyday life.</p>
+          <div className="eyebrow"><span className="eyebrow-square" /> HOUSE PLANS FOR INDIA · MADE PERSONAL</div>
+          <h1>Your plot.<br />Your kind <em>of home.</em></h1>
+          <p className="hero-lede">Explore architect-designed house plans made for Indian plots, local weather, family rituals, and the little things that make a place yours.</p>
           <div className="hero-buttons">
-            <a className="button button-primary" href="#designs">Find your home design <span aria-hidden="true">↗</span></a>
+            <a className="button button-primary" href="#designs">Explore house plans <span aria-hidden="true">↗</span></a>
             <a className="button button-quiet" href="/approach">Our approach <span aria-hidden="true">↗</span></a>
           </div>
           <div className="hero-note-line"><span className="note-sun" aria-hidden="true">✳</span><span>नक़्शे से घर तक</span><i /> <span>From plan to place</span></div>
@@ -53,7 +53,7 @@ export default function Home() {
         <div className="hero-scene">
           <Image className="hero-image" src="/images/hero-pune.webp" alt="Contemporary Pune home with a shaded verandah and terracotta jaali screen" fill priority sizes="(max-width: 760px) 100vw, 54vw" />
           <div className="hero-photo-shade" />
-          <div className="scene-index"><span>FIELD NOTE</span><span>01 / 04</span></div>
+          <div className="scene-index"><span>THE INDIAN HOME EDIT</span><span>01 / 04</span></div>
           <div className="hero-house-label">
             <span className="label-kicker">A SAMPLE DESIGN</span>
             <strong>Aangan House</strong>
