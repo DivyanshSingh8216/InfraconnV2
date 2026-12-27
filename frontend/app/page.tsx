@@ -30,8 +30,9 @@ export default function Home() {
         <Brand />
         <nav className="main-nav" aria-label="Main navigation">
           <a href="/designs">Find a design</a>
-          <a href="#approach">Our approach</a>
+          <a href="/approach">Our approach</a>
           <a href="/architect">For architects</a>
+          <a href="/contact">Contact</a>
         </nav>
         <a className="header-cta" href="/sign-in">Sign in <span aria-hidden="true">↗</span></a>
       </header>
@@ -43,7 +44,7 @@ export default function Home() {
           <p className="hero-lede">Architect-designed homes for the plot you already own — shaped around Indian light, weather, budgets, and everyday life.</p>
           <div className="hero-buttons">
             <a className="button button-primary" href="#designs">Find your home design <span aria-hidden="true">↗</span></a>
-            <a className="button button-quiet" href="#approach">See how it works <span aria-hidden="true">↓</span></a>
+            <a className="button button-quiet" href="/approach">Our approach <span aria-hidden="true">↗</span></a>
           </div>
           <div className="hero-note-line"><span className="note-sun" aria-hidden="true">✳</span><span>नक़्शे से घर तक</span><i /> <span>From plan to place</span></div>
         </div>
@@ -64,21 +65,6 @@ export default function Home() {
       </section>
 
       <Suspense fallback={<div className="catalog-loading">Loading the design library…</div>}><DesignFinder /></Suspense>
-
-      <section className="place-section" id="approach">
-        <div className="place-image-wrap"><Image src="/images/monsoon-kochi.webp" alt="A Kerala home designed for shade and monsoon rain" fill sizes="(max-width: 760px) 100vw, 48vw" /><span className="image-note">01 · RAIN-READY LIVING</span></div>
-        <div className="place-copy">
-          <div className="eyebrow"><span className="eyebrow-square" /> PLACE IS PART OF THE PLAN</div>
-          <h2>Built for more<br />than a <em>pretty picture.</em></h2>
-          <p>A good plan thinks about where the sun lands, how the rain moves, and what a family needs every day. Browse homes with the details that help you make a confident choice.</p>
-          <div className="place-points">
-            <div><span className="point-number">01</span><p><strong>Made for the plot</strong><br />See site dimensions and built-up area upfront.</p></div>
-            <div><span className="point-number">02</span><p><strong>Shaped by the climate</strong><br />Find courtyards, shade, airflow, and rain-smart details.</p></div>
-            <div><span className="point-number">03</span><p><strong>Clear about the package</strong><br />Know exactly what drawings and files you’ll receive.</p></div>
-          </div>
-          <a className="text-arrow" href="#designs">Explore homes by place <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
 
       <section className="purchase-section" id="purchase-flow">
         <div className="purchase-intro"><div className="section-topline"><span>NO GUESSWORK</span><span className="topline-rule" /><span>02 — KNOW BEFORE YOU BUY</span></div><h2>See the idea.<br /><em>Unlock the details.</em></h2><p>Every design page makes the next step clear. Preview the home first; purchase the licensed design package when you’re ready.</p></div>
